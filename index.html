@@ -1,84 +1,31 @@
-<!DOCTYPE html>
-<html lang="pt-BR">
 
+<!DOCTYPE html>
+<html lang="pt-br">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <title>Carros Elétricos</title>
-
 </head>
-
 <body>
 
-    <main>
+    <h2>Carros Elétricos</h2>
 
-        <div class="container">
+    <form>
+        <label>Nome completo:</label><br>
+        <input type="text" placeholder="Digite seu nome completo">
+        <br><br>
 
-            <section class="login">
+        <label>Modelo de carro elétrico favorito:</label><br>
+        <input type="text" placeholder="Ex: Tesla Model 3">
+        <br><br>
 
-                <h1>Carros Elétricos</h1>
+        <label>Crie uma senha de acesso:</label><br>
+        <input type="password" placeholder="Mínimo 6 caracteres" minlength="6">
+        <br><br>
 
-                    <div class="campo">
+        <input type="submit" value="Enviar">
+        <input type="reset" value="Limpar">
 
-                        <label for="text">Nome completo:<br></label>
-
-                        <input
-                            type="text"
-                            id="text"
-                            placeholder="Digite seu Nome completo"
-                            required
-                            
-                        >
-                    
-                    </div><br>
-
-                    <div class="campo">
-
-                        <label for="text">Modelo de carro elétrico favorito:<br></label>
-
-                        <input
-                            type="text"
-                            id="text"
-                            placeholder="Ex: Tesla Model 3"
-                            required
-                        >
-
-
-
-                    <div class="campo"><br>
-
-                        <label for="senha">Crie uma senha de acesso:</label>
-
-                        <div class="senha-container">
-
-                            <input
-                                type="password"
-                                id="senha"
-                                placeholder="Mínimo 6 caracteres"
-                                required
-                            >
-
-                        </div>
-
-                    </div>
-
-                    <br><button type="submit" class="entrar">
-                        Enviar
-                    </button>
-
-                    <button type="reset" class="entrar">
-                        Limpar
-                    </button>
-                </form>
-
-            </section>
-
-        </div>
-
-    </main>
+    </form>
 
 </body>
-
 </html>
-

@@ -1,85 +1,95 @@
+
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="pt-br">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Cadastro</title>
 
-    <link rel="stylesheet" href="atividade-02.css">
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(120deg, #74b9ff, #a29bfe);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
 
+        .container {
+            background-color: white;
+            width: 380px;
+            padding: 25px;
+            border-radius: 10px;
+        }
+
+        h2 {
+            text-align: center;
+            color: #333;
+        }
+
+        label {
+            font-weight: bold;
+            color: #34495e;
+        }
+
+        input {
+            width: 100%;
+            padding: 10px;
+            margin-top: 5px;
+            margin-bottom: 15px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            box-sizing: border-box;
+        }
+
+        button {
+            width: 100%;
+            padding: 10px;
+            background-color: #0984e3;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        p {
+            text-align: center;
+            font-size: 13px;
+            color: #777;
+        }
+
+        a {
+            color: #0984e3;
+            text-decoration: none;
+        }
+    </style>
 </head>
+
 <body>
+
     <div class="container">
 
-            <section class="login">
+        <h2>Cadastro</h2>
 
-                <h1>Cadastro</h1>
+        <form>
 
-                    <div class="campo">
+            <label>Nome completo</label>
+            <input type="text" required>
 
-                        <label for="text">Nome completo:<br></label>
+            <label>E-mail</label>
+            <input type="email" required>
 
-                        <input
-                            type="text"
-                            id="text"
-                            required
-                            
-                        >
-                    
-                    </div><br>
+            <label>Senha</label>
+            <input type="password" required>
 
-                    <div class="campo">
+            <button type="submit">Cadastrar</button>
 
-                        <label for="email">E-mail:<br></label>
+        </form>
 
-                        <input
-                            type="email"
-                            id="email"
-                            required
-                        >
+        <p>Já possui uma conta? <a href="login.html">Entrar</a></p>
 
-
-
-                    <div class="campo"><br>
-
-                        <label for="senha">Crie uma senha de acesso:</label>
-
-                        <div class="senha-container">
-
-                            <input
-                                type="password"
-                                id="senha"
-                                required
-                            >
-
-                        </div>
-
-                    </div>
-
-                    <br><button type="submit" class="entrar">
-                        Cadastrar
-                    </button><br>
-
-                </form>
-                 <div class="cadastro">
-
-                    <br>Já possui uma conta?
-
-                    <a href="">
-                        Entrar
-                    </a>
-
-                </div>
-
-            </section>
-
-        </div>
-
-    </main>
-
-</body>
-
-</html>
+    </div>
 
 </body>
 </html>
